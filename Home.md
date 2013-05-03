@@ -10,4 +10,4 @@ Welcome to the problems wiki!
 : staticsを参照
 
 ## TIPS集
-git使えるよ
+git使えるよ。オンラインリファンレンス (http://git-scm.com/book/ja)
