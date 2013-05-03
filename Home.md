@@ -4,3 +4,7 @@ Welcome to the problems wiki!
 * NOP001
 * NOP002
 * [NOP003](wiki/NOP003)
+
+## TIPS集
+git使えるよ
+
