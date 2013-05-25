@@ -6,6 +6,7 @@ Welcome to the problems wiki!
 * [NOP003](wiki/NOP003)
 * [NOP004](wiki/NOP004)
 * [NOP005](wiki/NOP005)
+* [NOP006](wiki/NOP006)
 
 ## AOJで今まで解いた問題
 [ogura01](http://judge.u-aizu.ac.jp/onlinejudge/user.jsp?id=ogura01)
