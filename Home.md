@@ -13,7 +13,7 @@ Welcome to the problems wiki!
 * ogura : [NOPのためのSTL-Allocator](http://www.slideshare.net/yutaogura31/stlalloator)
 * takai : Photoshop&Illustrator
 * ogura : [今日からはじめるVim入門](http://www.slideshare.net/yutaogura31/vim-22315910)
-* miwa  : Pyhton入門
+* miwa  : [Pyhton入門](http://www.slideshare.net/miwa207/python-22327196)
 
 ### 今作ってるLT
 * takai : Photoshop Plugin
