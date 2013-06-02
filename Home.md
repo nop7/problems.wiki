@@ -16,6 +16,9 @@ Welcome to the problems wiki!
 * miwa  : Pyhton入門
 
 ### 今作ってるLT
+* takai : Photoshop Plugin
+* nakaharai : Emacs
+* okazaki   : サウンドの話
 
 ## TIPS集
 * [git](http://git-scm.com/book/ja)使えるよ。
