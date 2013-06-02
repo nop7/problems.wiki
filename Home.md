@@ -8,9 +8,14 @@ Welcome to the problems wiki!
 * [NOP005](wiki/NOP005)
 * [NOP006](wiki/NOP006)
 
-## AOJで今まで解いた問題
-[ogura01](http://judge.u-aizu.ac.jp/onlinejudge/user.jsp?id=ogura01)
-: staticsを参照
+## LT集
+### 今までやったLT
+* ogura : NOPのためのSTL-Allocator
+* takai : Photoshop&Illustrator
+* ogura : 今日からはじめるVim入門
+
+### 今作ってるLT
+
 
 ## TIPS集
 * [git](http://git-scm.com/book/ja)使えるよ。
