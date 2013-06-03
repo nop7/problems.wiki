@@ -7,6 +7,7 @@ Welcome to the problems wiki!
 * [NOP004](wiki/NOP004)
 * [NOP005](wiki/NOP005)
 * [NOP006](wiki/NOP006)
+* [NOP007](wiki/NOP007)
 
 ## LT集
 ### 今までやったLT
