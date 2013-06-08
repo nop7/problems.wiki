@@ -12,7 +12,7 @@ Welcome to the problems wiki!
 ## LT集
 ### 今までやったLT
 * ogura : [NOPのためのSTL-Allocator](http://www.slideshare.net/yutaogura31/stlalloator)
-* takai : Photoshop&Illustrator
+* takai : [Photoshop&Illustratorを用いたタイトルロゴ作成入門](http://www.slideshare.net/ano7013/nop007-re-editing)
 * ogura : [今日からはじめるVim入門](http://www.slideshare.net/yutaogura31/vim-22315910)
 * miwa  : [Pyhton入門](http://www.slideshare.net/miwa207/python-22327196)
 
