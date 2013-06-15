@@ -8,13 +8,16 @@ Welcome to the problems wiki!
 * [NOP005](wiki/NOP005)
 * [NOP006](wiki/NOP006)
 * [NOP007](wiki/NOP007)
+* [NOP008](wiki/NOP008)
+* [NOP009](wiki/NOP009)
 
 ## LT集
 ### 今までやったLT
-* ogura : [NOPのためのSTL-Allocator](http://www.slideshare.net/yutaogura31/stlalloator)
+* ogura : [NOPのためのSTL-Allocator](http://sdrv.ms/11GvVnn)
 * takai : [Photoshop&Illustratorを用いたタイトルロゴ作成入門](http://www.slideshare.net/ano7013/nop007-re-editing)
-* ogura : [今日からはじめるVim入門](http://www.slideshare.net/yutaogura31/vim-22315910)
+* ogura : [今日からはじめるVim入門](http://sdrv.ms/13IiQ0b)
 * miwa  : [Pyhton入門](http://www.slideshare.net/miwa207/python-22327196)
+* ogura : [AOJ0234にみるダイクストラ法の応用](http://sdrv.ms/11GvKsb)
 
 ### 今作ってるLT
 * takai : Photoshop Plugin
@@ -24,3 +27,4 @@ Welcome to the problems wiki!
 ## TIPS集
 * [git](http://git-scm.com/book/ja)使えるよ。
 * [Introduction To TopCoder, 今日からはじめるTopCoder](http://d.hatena.ne.jp/cou929_la/20091005/1254725798)
+
