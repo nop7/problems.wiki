@@ -27,4 +27,4 @@ Welcome to the problems wiki!
 ## TIPS集
 * [git](http://git-scm.com/book/ja)使えるよ。
 * [Introduction To TopCoder, 今日からはじめるTopCoder](http://d.hatena.ne.jp/cou929_la/20091005/1254725798)
-
+* [競技プログラミングのためのC++入門](http://www.slideshare.net/natrium11321/c-15437810)
