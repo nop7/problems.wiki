@@ -10,6 +10,13 @@ Welcome to the problems wiki!
 * [NOP007](wiki/NOP007)
 * [NOP008](wiki/NOP008)
 * [NOP009](wiki/NOP009)
+* [NOP010](wiki/NOP010)
+* [NOP011](wiki/NOP011)
+* [NOP012](wiki/NOP012)
+* [NOP013](wiki/NOP013)
+* [NOP014](wiki/NOP014)
+* [NOP015](wiki/NOP015)
+
 
 ## LT集
 ### 今までやったLT
