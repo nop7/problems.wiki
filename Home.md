@@ -25,6 +25,7 @@ Welcome to the problems wiki!
 * ogura : [今日からはじめるVim入門](http://sdrv.ms/13IiQ0b)
 * miwa  : [Pyhton入門](http://www.slideshare.net/miwa207/python-22327196)
 * ogura : [AOJ0234にみるダイクストラ法の応用](http://sdrv.ms/11GvKsb)
+* ogura : [ゲームから学ぶゲームデザイン論](http://sdrv.ms/14ndMkG)
 
 ### 今作ってるLT
 * takai : Photoshop Plugin
