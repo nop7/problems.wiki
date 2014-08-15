@@ -1,4 +1,8 @@
-Welcome to the problems wiki!
+Welcome to the NOP problems wiki!
+
+## 概要
+競技プログラミングやゲームプログラミングに関する情報をまとめて充実したプログラミングライフを送りましょう。
+このWikiに情報を集積して行きたいです。
 
 ## NOP各回まとめ
 * NOP001
@@ -17,7 +21,6 @@ Welcome to the problems wiki!
 * [NOP014](wiki/NOP014)
 * [NOP015](wiki/NOP015)
 
-
 ## LT集
 ### 今までやったLT
 * ogura : [NOPのためのSTL-Allocator](http://sdrv.ms/11GvVnn)
@@ -26,11 +29,6 @@ Welcome to the problems wiki!
 * miwa  : [Pyhton入門](http://www.slideshare.net/miwa207/python-22327196)
 * ogura : [AOJ0234にみるダイクストラ法の応用](http://sdrv.ms/11GvKsb)
 * ogura : [ゲームから学ぶゲームデザイン論](http://sdrv.ms/14ndMkG)
-
-### 今作ってるLT
-* takai : Photoshop Plugin
-* nakaharai : Emacs
-* okazaki   : サウンドの話
 
 ## TIPS集
 * [git](http://git-scm.com/book/ja)使えるよ。
