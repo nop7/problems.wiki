@@ -43,5 +43,10 @@ Welcome to the NOP problems wiki!
 * ogura : [AOJ0234にみるダイクストラ法の応用](http://sdrv.ms/11GvKsb)
 * ogura : [ゲームから学ぶゲームデザイン論](http://sdrv.ms/14ndMkG)
 
-## CEDEC
-http://www.ai-comp.net/cedec2013/
+## LINK
+* [AtCoder](http://atcoder.jp/)
+   * 日本語の競技プログラミングサイト。練習問題も充実
+* [TopCoder](http://community.topcoder.com/tc)
+   * 世界的に有名な競技プログラミングサイト。SRM(SingleRoundMatch)が挑戦しやすい。サイトは非常に見にくい
+* [AOJ(AizuOnlineJudge)](http://judge.u-aizu.ac.jp/onlinejudge/)
+   * こちらも日本語の競技プログラミングサイト
