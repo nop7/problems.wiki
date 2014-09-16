@@ -1,32 +1,8 @@
-Welcome to the NOP problems wiki!
-
 ## 概要
 競技プログラミングやゲームプログラミングに関する情報をまとめて充実したプログラミングライフを送りましょう。
 このWikiに情報を集積して行きたいです。
 
-## NOP各回まとめ
-初年度は頑張って付けてましたが付けていない日が多いです。
-* 2013年度
-   * NOP001
-   * NOP002
-   * [NOP003](wiki/NOP003)
-   * [NOP004](wiki/NOP004)
-   * [NOP005](wiki/NOP005)
-   * [NOP006](wiki/NOP006)
-   * [NOP007](wiki/NOP007)
-   * [NOP008](wiki/NOP008)
-   * [NOP009](wiki/NOP009)
-   * [NOP010](wiki/NOP010)
-   * [NOP011](wiki/NOP011)
-   * [NOP012](wiki/NOP012)
-   * [NOP013](wiki/NOP013)
-   * [NOP014](wiki/NOP014)
-* 2014年度
-   * NOP20140419
-      * New Generation 参戦会@豪邸
-   * NOP20140601
-   * NOP20140713
-      * ソシャゲを支える技術@ホワイトハウス
+[NOP各回まとめ](wiki/開催履歴)
 
 ## TIPS集
 * [競技プログラミング環境の構築](wiki/競技プログラミング環境の構築)
