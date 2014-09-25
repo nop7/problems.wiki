@@ -5,7 +5,7 @@
 [NOP各回まとめ](wiki/開催履歴)
 
 ## TIPS集
-* [競技プログラミング環境の構築](wiki/競技プログラミング環境の構築)
+* [(重要)競技プログラミング環境の構築](wiki/競技プログラミング環境の構築)
 * [git](http://git-scm.com/book/ja)使えるよ。
 * [Introduction To TopCoder, 今日からはじめるTopCoder](http://d.hatena.ne.jp/cou929_la/20091005/1254725798)
 * [競技プログラミングのためのC++入門](http://www.slideshare.net/natrium11321/c-15437810)
