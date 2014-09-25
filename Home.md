@@ -30,3 +30,5 @@
    * 世界的に有名な競技プログラミングサイト。SRM(SingleRoundMatch)が挑戦しやすい。サイトは非常に見にくい
 * [AOJ(AizuOnlineJudge)](http://judge.u-aizu.ac.jp/onlinejudge/)
    * こちらも日本語の競技プログラミングサイト
+* [Topcoder部](http://topcoder.g.hatena.ne.jp/)
+   * 競技プログラミングカレンダー
