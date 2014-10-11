@@ -19,7 +19,7 @@
 * ogura : [秋のVim祭り -Rubyを添えて-](http://www.slideshare.net/yutaogura31/vim-ruby)
 * ogura : [NOPのためのSTL-Allocator](http://sdrv.ms/11GvVnn)
 * takai : [Photoshop&Illustratorを用いたタイトルロゴ作成入門](http://www.slideshare.net/ano7013/nop007-re-editing)
-* ogura : [今日からはじめるVim入門](http://sdrv.ms/13IiQ0b)
+* ogura : [今日からはじめるVim入門 (古くなってます)](http://sdrv.ms/13IiQ0b)
 * miwa  : [Pyhton入門](http://www.slideshare.net/miwa207/python-22327196)
 * ogura : [AOJ0234にみるダイクストラ法の応用](http://sdrv.ms/11GvKsb)
 * ogura : [ゲームから学ぶゲームデザイン論](http://sdrv.ms/14ndMkG)
