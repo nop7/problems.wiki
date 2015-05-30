@@ -17,6 +17,7 @@
 
 ## LT集
 ### 今までやったLT
+* ogura : [動的計画法の話](https://drive.google.com/open?id=1EaDkg1GYirwH7_GF7rc_RyDhiQsSckXBjpUTF4TAxxo&authuser=0)
 * ogura : [秋のVim祭り -Rubyを添えて-](http://www.slideshare.net/yutaogura31/vim-ruby)
 * ogura : [NOPのためのSTL-Allocator](http://sdrv.ms/11GvVnn)
 * takai : [Photoshop&Illustratorを用いたタイトルロゴ作成入門](http://www.slideshare.net/ano7013/nop007-re-editing)
